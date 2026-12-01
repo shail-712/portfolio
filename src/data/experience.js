@@ -29,10 +29,8 @@ const experience = [
     role: 'Software Development Intern',
     company: 'MicroDot Softwares',
     duration: 'Dec 2024 – Jan 2025',
-    // [VERIFY] Your brief said "PHP/JS web portals", but your resume lists
-    // JavaScript, Bootstrap and HTML/CSS with no PHP. Add PHP here if it applies.
     description: [
-      'Shipped production web apps for a shipping-container sales client using JavaScript, Bootstrap and HTML/CSS.',
+      'Shipped production web apps for a shipping-container sales client using PHP, JavaScript, Bootstrap and HTML/CSS.',
     ],
   },
 ];
