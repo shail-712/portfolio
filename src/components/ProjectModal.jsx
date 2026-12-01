@@ -77,13 +77,13 @@ export default function ProjectModal({ project, isOpen, onClose }) {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25, ease: 'easeOut' }}
           onClick={onClose}
-          aria-modal="true"
-          role="dialog"
-          aria-labelledby="modal-title"
         >
           <motion.div
             ref={modalRef}
             id="project-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-title"
             className="relative bg-[var(--color-bg-surface)] rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[var(--color-border-subtle)]"
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}

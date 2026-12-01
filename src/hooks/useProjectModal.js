@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useRef } from 'react';
 
 /**
  * useProjectModal Hook
@@ -13,8 +13,11 @@ import { useState, useCallback } from 'react';
 export function useProjectModal() {
   const [isOpen, setIsOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
+  // Element that had focus when the modal opened, so focus can return to it on close
+  const openerRef = useRef(null);
 
   const openModal = useCallback((project) => {
+    openerRef.current = document.activeElement;
     setSelectedProject(project);
     setIsOpen(true);
     // Prevent body scroll when modal is open
@@ -25,6 +28,9 @@ export function useProjectModal() {
     setIsOpen(false);
     // Restore body scroll
     document.body.style.overflow = '';
+    // Return focus to the card (or other element) that opened the modal
+    openerRef.current?.focus?.();
+    openerRef.current = null;
     // Delay clearing project data for exit animation
     setTimeout(() => setSelectedProject(null), 300);
   }, []);
