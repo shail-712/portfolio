@@ -75,7 +75,7 @@ export default function Hero() {
         >
           <motion.p
             variants={itemVariants}
-            className="font-mono text-[var(--color-fcb-grana)] mb-4 text-sm md:text-base tracking-widest uppercase"
+            className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] mb-4 text-sm md:text-base tracking-widest uppercase"
           >
             Hi, my name is
           </motion.p>
@@ -125,7 +125,7 @@ export default function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 id="cta-download-resume"
-                className="group flex items-center justify-center gap-2 px-8 py-4 border-[2px] border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] dark:border-[var(--color-border-subtle)] font-mono text-sm font-bold rounded hover:bg-[var(--color-bg-surface)] hover:text-[var(--color-fcb-grana)] dark:hover:border-[var(--color-fcb-grana)] transition-all duration-300 hover:-translate-y-1 dark:hover:shadow-[0_4px_14px_rgba(255,255,255,0.05)]"
+                className="group flex items-center justify-center gap-2 px-8 py-4 border-[2px] border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] dark:border-[var(--color-border-subtle)] font-mono text-sm font-bold rounded hover:bg-[var(--color-bg-surface)] hover:text-[var(--color-fcb-grana)] dark:hover:text-[var(--color-fcb-gold)] dark:hover:border-[var(--color-fcb-grana)] transition-all duration-300 hover:-translate-y-1 dark:hover:shadow-[0_4px_14px_rgba(255,255,255,0.05)]"
               >
                 <span>Download Resume</span>
                 <svg className="w-5 h-5 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -135,7 +135,7 @@ export default function Hero() {
             ) : (
               <Link
                 to="/contact"
-                className="group flex items-center justify-center gap-2 px-8 py-4 border-[2px] border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] dark:border-[var(--color-border-subtle)] font-mono text-sm font-bold rounded hover:bg-[var(--color-bg-surface)] hover:text-[var(--color-fcb-grana)] dark:hover:border-[var(--color-fcb-grana)] transition-all duration-300 hover:-translate-y-1 dark:hover:shadow-[0_4px_14px_rgba(255,255,255,0.05)]"
+                className="group flex items-center justify-center gap-2 px-8 py-4 border-[2px] border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] dark:border-[var(--color-border-subtle)] font-mono text-sm font-bold rounded hover:bg-[var(--color-bg-surface)] hover:text-[var(--color-fcb-grana)] dark:hover:text-[var(--color-fcb-gold)] dark:hover:border-[var(--color-fcb-grana)] transition-all duration-300 hover:-translate-y-1 dark:hover:shadow-[0_4px_14px_rgba(255,255,255,0.05)]"
               >
                 <span>Let's Talk</span>
                 <svg className="w-5 h-5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">

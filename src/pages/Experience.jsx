@@ -16,7 +16,7 @@ export default function Experience() {
   return (
     <div id="experience-page">
       <SectionReveal className="max-w-4xl mx-auto px-6 md:px-12 pt-32 pb-24">
-        <p className="font-mono text-[var(--color-fcb-grana)] font-bold text-sm mb-2 uppercase tracking-wide">My Journey</p>
+        <p className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-sm mb-2 uppercase tracking-wide">My Journey</p>
         <h1 className="font-heading text-4xl md:text-5xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-12">
           Experience
         </h1>

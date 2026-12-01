@@ -27,7 +27,7 @@ export default function About() {
 
       {/* Bio section */}
       <SectionReveal className="mb-24">
-        <p className="font-mono text-[var(--color-fcb-grana)] font-bold text-sm mb-2 uppercase tracking-wide">Get to know me</p>
+        <p className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-sm mb-2 uppercase tracking-wide">Get to know me</p>
         <h1 className="font-heading text-4xl md:text-5xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-12">
           About Me
         </h1>
@@ -98,7 +98,7 @@ export default function About() {
 
       {/* Skills section */}
       <SectionReveal id="skills-section">
-        <p className="font-mono text-[var(--color-fcb-grana)] font-bold text-sm mb-2 uppercase tracking-wide">What I work with</p>
+        <p className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-sm mb-2 uppercase tracking-wide">What I work with</p>
         <h2 className="font-heading text-3xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-12">
           Skills &amp; Technologies
         </h2>

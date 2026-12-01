@@ -33,8 +33,8 @@ function NotFound() {
       id="not-found-page"
       className="flex flex-col items-center justify-center min-h-[60vh] px-6 text-center"
     >
-      <p className="font-mono text-[var(--color-fcb-grana)] font-bold text-sm mb-4">404</p>
-      <h1 className="font-heading text-5xl font-bold text-[var(--color-fcb-blau)] mb-4">
+      <p className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-sm mb-4">404</p>
+      <h1 className="font-heading text-5xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-4">
         Page Not Found
       </h1>
       <p className="font-body text-[var(--color-text-muted)] mb-8">

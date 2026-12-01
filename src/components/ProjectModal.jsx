@@ -97,7 +97,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
               id="modal-close-btn"
               onClick={onClose}
               aria-label="Close project details"
-              className="absolute top-4 right-4 text-[var(--color-text-muted)] hover:text-[var(--color-fcb-grana)] transition-colors duration-200 text-xl leading-none p-1"
+              className="absolute top-4 right-4 text-[var(--color-text-muted)] hover:text-[var(--color-fcb-grana)] dark:hover:text-[var(--color-fcb-gold)] transition-colors duration-200 text-xl leading-none p-1"
             >
               ✕
             </button>
@@ -120,11 +120,11 @@ export default function ProjectModal({ project, isOpen, onClose }) {
 
             {/* Content */}
             <div className="p-8">
-              <span className="font-mono text-[var(--color-fcb-grana)] font-bold text-xs uppercase tracking-wider mb-2 block">
+              <span className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-xs uppercase tracking-wider mb-2 block">
                 {project.category}
               </span>
 
-              <h2 id="modal-title" className="font-heading text-2xl font-bold text-[var(--color-fcb-blau)] mb-4">
+              <h2 id="modal-title" className="font-heading text-2xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-4">
                 {project.title}
               </h2>
 
@@ -134,7 +134,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
 
               {/* Tech stack */}
               <div className="mb-6">
-                <h4 className="font-mono text-sm text-[var(--color-fcb-blau)] font-bold mb-3">Tech Stack</h4>
+                <h4 className="font-mono text-sm text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] font-bold mb-3">Tech Stack</h4>
                 <div className="flex flex-wrap gap-2">
                   {project.techStack.map((tech) => (
                     <span
@@ -155,7 +155,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     id="modal-github-link"
-                    className="px-5 py-2.5 border border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] font-mono text-sm rounded hover:bg-[var(--color-fcb-blau)]/10 transition-colors duration-200"
+                    className="px-5 py-2.5 border border-[var(--color-fcb-blau)] text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] dark:border-[var(--color-border-subtle)] font-mono text-sm rounded hover:bg-[var(--color-fcb-blau)]/10 transition-colors duration-200"
                   >
                     View on GitHub
                   </a>

@@ -88,7 +88,7 @@ export default function ProjectCard({ project, onOpenModal }) {
       <div className="p-6 flex flex-col flex-grow">
         {/* Category + link icons */}
         <div className="flex justify-between items-start mb-4">
-          <span className="font-mono text-[var(--color-fcb-grana)] font-bold text-xs uppercase tracking-wider">{category}</span>
+          <span className="font-mono text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] font-bold text-xs uppercase tracking-wider">{category}</span>
 
           {/* Link icons — stop propagation so clicking them doesn't open modal */}
           <div
@@ -102,7 +102,7 @@ export default function ProjectCard({ project, onOpenModal }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${title} GitHub repository`}
-                className="hover:text-[var(--color-fcb-blau)] transition-colors duration-200"
+                className="hover:text-[var(--color-fcb-blau)] dark:hover:text-[var(--color-fcb-gold)] transition-colors duration-200"
               >
                 <GitHubIcon className="w-5 h-5" />
               </a>
@@ -113,7 +113,7 @@ export default function ProjectCard({ project, onOpenModal }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${title} live demo`}
-                className="hover:text-[var(--color-fcb-blau)] transition-colors duration-200"
+                className="hover:text-[var(--color-fcb-blau)] dark:hover:text-[var(--color-fcb-gold)] transition-colors duration-200"
               >
                 <ExternalLinkIcon className="w-5 h-5" />
               </a>
@@ -121,7 +121,7 @@ export default function ProjectCard({ project, onOpenModal }) {
           </div>
         </div>
 
-        <h3 className="font-heading text-xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-3 group-hover:text-[var(--color-fcb-grana)] transition-colors duration-200">
+        <h3 className="font-heading text-xl font-bold text-[var(--color-fcb-blau)] dark:text-[var(--color-text-primary)] mb-3 group-hover:text-[var(--color-fcb-grana)] dark:group-hover:text-[var(--color-fcb-gold)] transition-colors duration-200">
           {title}
         </h3>
 

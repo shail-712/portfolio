@@ -106,7 +106,7 @@ export default function ContactForm() {
             className={`w-full bg-[var(--color-bg-primary)] border ${fieldBorder('user_name')} text-[var(--color-text-primary)] rounded px-4 py-3 outline-none transition-colors duration-200 font-body`}
           />
           {touched.user_name && errors.user_name && (
-            <span id="name-error" role="alert" className="text-[var(--color-fcb-grana)] text-xs font-mono mt-1 block">
+            <span id="name-error" role="alert" className="text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] text-xs font-mono mt-1 block">
               {errors.user_name}
             </span>
           )}
@@ -134,7 +134,7 @@ export default function ContactForm() {
             className={`w-full bg-[var(--color-bg-primary)] border ${fieldBorder('user_email')} text-[var(--color-text-primary)] rounded px-4 py-3 outline-none transition-colors duration-200 font-body`}
           />
           {touched.user_email && errors.user_email && (
-            <span id="email-error" role="alert" className="text-[var(--color-fcb-grana)] text-xs font-mono mt-1 block">
+            <span id="email-error" role="alert" className="text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] text-xs font-mono mt-1 block">
               {errors.user_email}
             </span>
           )}
@@ -161,7 +161,7 @@ export default function ContactForm() {
             className={`w-full bg-[var(--color-bg-primary)] border ${fieldBorder('message')} text-[var(--color-text-primary)] rounded px-4 py-3 outline-none transition-colors duration-200 font-body resize-y`}
           />
           {touched.message && errors.message && (
-            <span id="message-error" role="alert" className="text-[var(--color-fcb-grana)] text-xs font-mono mt-1 block">
+            <span id="message-error" role="alert" className="text-[var(--color-fcb-grana)] dark:text-[var(--color-fcb-gold)] text-xs font-mono mt-1 block">
               {errors.message}
             </span>
           )}
