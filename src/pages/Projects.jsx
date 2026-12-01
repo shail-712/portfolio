@@ -56,11 +56,10 @@ export default function Projects({ onOpenModal }) {
         {/* Project Grid */}
         {filteredProjects.length > 0 ? (
           <div id="projects-grid" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-            {filteredProjects.map((project, index) => (
+            {filteredProjects.map((project) => (
               <ProjectCard
                 key={project.id}
                 project={project}
-                index={index}
                 onOpenModal={onOpenModal}
               />
             ))}

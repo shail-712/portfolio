@@ -32,7 +32,7 @@ function ExternalLinkIcon({ className }) {
   );
 }
 
-export default function ProjectCard({ project, index = 0, onOpenModal }) {
+export default function ProjectCard({ project, onOpenModal }) {
   const { id, title, description, techStack, githubLink, liveLink, image, category } = project;
 
   // Build initials for the fallback gradient block
