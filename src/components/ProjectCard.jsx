@@ -33,7 +33,7 @@ function ExternalLinkIcon({ className }) {
 }
 
 export default function ProjectCard({ project, onOpenModal }) {
-  const { id, title, description, techStack, githubLink, liveLink, image, category } = project;
+  const { id, title, tagline, description, techStack, githubLink, liveLink, image, category } = project;
 
   // Build initials for the fallback gradient block
   const initials = title
@@ -126,7 +126,7 @@ export default function ProjectCard({ project, onOpenModal }) {
         </h3>
 
         <p className="font-body text-[var(--color-text-muted)] text-sm mb-5 line-clamp-3">
-          {description}
+          {tagline || description}
         </p>
 
         <ul className="flex flex-wrap gap-2.5 font-mono text-xs mt-auto pt-2">
