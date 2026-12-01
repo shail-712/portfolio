@@ -18,48 +18,12 @@ const projects = [
     featured: true,
   },
   {
-    id: 'ai-truth-weaver',
-    title: 'AI Truth Weaver',
-    description:
-      'A fact-checking platform that uses NLP and knowledge graphs to verify claims against trusted sources, providing transparency scores and evidence chains.',
-    techStack: ['Python', 'PyTorch', 'Neo4j', 'FastAPI', 'React'],
-    githubLink: 'https://github.com/shail-712/ai-truth-weaver',
-    liveLink: null,
-    image: null,
-    category: 'ML',
-    featured: true,
-  },
-  {
-    id: 'echonote-ai',
-    title: 'EchoNote AI',
-    description:
-      'A React Native mobile app that converts voice recordings into structured summaries using speech-to-text and AI summarization, with organized note management.',
-    techStack: ['React Native', 'Expo', 'Redux Toolkit', 'Node.js'],
-    githubLink: 'https://github.com/shail-712/echonote-ai',
-    liveLink: null,
-    image: null,
-    category: 'Web',
-    featured: true,
-  },
-  {
     id: 'portfolio-website',
     title: 'Portfolio Website',
     description:
       'This very portfolio — a modern, recruiter-focused site built with React + Vite, featuring dark mode, project filtering, and EmailJS contact integration.',
     techStack: ['React', 'Vite', 'Framer Motion', 'EmailJS'],
     githubLink: 'https://github.com/shail-712/portfolio',
-    liveLink: null,
-    image: null,
-    category: 'Web',
-    featured: false,
-  },
-  {
-    id: 'captcha-system',
-    title: 'Audio Captcha System',
-    description:
-      'A custom CAPTCHA implementation featuring audio-based verification, built with Node.js for enhanced accessibility and bot prevention.',
-    techStack: ['Node.js', 'Express', 'JavaScript', 'Web Audio API'],
-    githubLink: 'https://github.com/shail-712/captcha-system',
     liveLink: null,
     image: null,
     category: 'Web',
