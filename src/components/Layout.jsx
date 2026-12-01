@@ -67,7 +67,7 @@ export default function Layout({ theme, toggleTheme }) {
       >
         <p>
           Designed &amp; Built by{' '}
-          <span className="text-[var(--color-fcb-gold)]">Shail Shaji</span>
+          <span className="text-[var(--color-fcb-gold-text)]">Shail Shaji</span>
           {' '}· {new Date().getFullYear()}
         </p>
       </footer>

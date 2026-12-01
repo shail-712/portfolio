@@ -161,7 +161,7 @@ export default function Hero() {
         >
           <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden border-[3px] border-[var(--color-fcb-blau)] dark:border-[var(--color-fcb-grana)] bg-[var(--color-bg-primary)] animate-aura flex items-center justify-center shadow-2xl">
             {/* If you have a real image, swap out this placeholder text for an <img /> */}
-            <span className="font-heading text-7xl font-bold text-[var(--color-fcb-gold)]">
+            <span className="font-heading text-7xl font-bold text-[var(--color-fcb-gold-text)]">
               {personal.name.split(' ').map(n => n[0]).join('')}
             </span>
           </div>
