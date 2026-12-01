@@ -12,6 +12,15 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { useEffect, Suspense } from 'react';
 import Navbar from './Navbar';
 
+const SITE_TITLE = 'Shail Shaji — Full-Stack Developer & ML Engineer';
+const PAGE_TITLES = {
+  '/': SITE_TITLE,
+  '/projects': 'Projects · Shail Shaji',
+  '/experience': 'Experience · Shail Shaji',
+  '/about': 'About · Shail Shaji',
+  '/contact': 'Contact · Shail Shaji',
+};
+
 function PageLoader() {
   return (
     <div
@@ -33,6 +42,12 @@ export default function Layout({ theme, toggleTheme }) {
   // Scroll to top on route change
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
+
+  // Per-route document title (unknown routes are the 404 page)
+  useEffect(() => {
+    const path = pathname.replace(/\/+$/, '') || '/';
+    document.title = PAGE_TITLES[path] ?? 'Page Not Found · Shail Shaji';
   }, [pathname]);
 
   return (
