@@ -37,9 +37,17 @@ export default function Experience() {
               <p className="font-mono text-sm text-[var(--color-fcb-grana)] dark:text-[var(--color-text-muted)] font-bold mb-4">
                 {exp.company} <span className="text-[var(--color-text-muted)] font-normal px-2">|</span> {exp.duration}
               </p>
-              <p className="font-body text-[var(--color-text-muted)] leading-relaxed">
-                {exp.description}
-              </p>
+              {Array.isArray(exp.description) ? (
+                <ul className="font-body text-[var(--color-text-muted)] leading-relaxed list-disc pl-5 space-y-2">
+                  {exp.description.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="font-body text-[var(--color-text-muted)] leading-relaxed">
+                  {exp.description}
+                </p>
+              )}
             </div>
           ))}
         </div>
