@@ -1,16 +1,48 @@
-# React + Vite
+# Shail Shaji — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site: projects, experience, about and a contact form.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 + Vite, React Router 7
+- Tailwind CSS 4, Framer Motion
+- EmailJS for the contact form
+- Deployed on Vercel (`vercel.json` holds the SPA rewrite and security headers)
 
-## React Compiler
+## Running locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm ci
+cp .env.example .env   # then fill in the EmailJS values
+npm run dev
+```
 
-## Expanding the ESLint configuration
+| Script | What it does |
+|---|---|
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build to `dist/` |
+| `npm run preview` | Serve the production build |
+| `npm run lint` | ESLint |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Environment variables
+
+| Variable | Purpose |
+|---|---|
+| `VITE_EMAILJS_SERVICE_ID` | EmailJS service ID |
+| `VITE_EMAILJS_TEMPLATE_ID` | EmailJS template ID |
+| `VITE_EMAILJS_PUBLIC_KEY` | EmailJS public key |
+
+Without these, submitting the contact form shows an error with an "Email directly instead" `mailto:` link.
+
+## Editing content
+
+All site content lives in `src/data/`:
+
+- `personal.js` — name, role, bio, social links, resume URL
+- `projects.js` — project cards (`featured: true` shows a project on the home page)
+- `experience.js` — experience timeline (newest first)
+- `skills.js` — skill groups on the About page
+
+## CI
+
+`.github/workflows/ci.yml` runs `npm ci`, `npm run lint` and `npm run build` on pushes to `main` and on pull requests.
