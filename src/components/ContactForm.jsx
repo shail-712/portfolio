@@ -16,6 +16,7 @@
 
 import { useRef } from 'react';
 import { useEmailJS, useFormValidation, validators } from '../hooks';
+import personal from '../data/personal';
 
 const initialValues = { user_name: '', user_email: '', message: '' };
 
@@ -74,7 +75,7 @@ export default function ContactForm() {
         >
           <p>{emailError || 'Failed to send message via EmailJS.'}</p>
           <a
-            href={`mailto:shailshaji@example.com?subject=Contact%20Form%20Fallback&body=${encodeURIComponent(values.message || '')}`}
+            href={`mailto:${personal.email}?subject=Contact%20Form%20Fallback&body=${encodeURIComponent(values.message || '')}`}
             className="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700 transition"
           >
             Email directly instead

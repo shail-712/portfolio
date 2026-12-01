@@ -26,6 +26,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
     if (!isOpen) return;
     const onKey = (e) => { if (e.key === 'Escape') onClose(); };
     document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
   }, [isOpen, onClose]);
 
   // Focus trap handler

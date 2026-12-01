@@ -6,10 +6,12 @@
 
 import { motion } from 'framer-motion';
 
-export function SectionReveal({ children, className = '' }) {
+export function SectionReveal({ children, className = '', id, ...rest }) {
   return (
     <motion.section
+      id={id}
       className={className}
+      {...rest}
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
