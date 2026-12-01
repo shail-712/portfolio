@@ -43,7 +43,7 @@ export function useEmailJS() {
     if (!serviceId || !templateId || !publicKey) {
       setStatus(STATUS.ERROR);
       setError('EmailJS configuration is missing. Check your .env file.');
-      console.error('Missing EmailJS env vars:', { serviceId, templateId, publicKey });
+      console.error('Missing EmailJS env vars (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY).');
       return false;
     }
 
