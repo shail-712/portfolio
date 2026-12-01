@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import personal from '../data/personal';
 
@@ -20,6 +20,18 @@ const itemVariants = {
 };
 
 export default function Hero() {
+  // Users who ask for reduced motion get the background paths drawn statically
+  const reduceMotion = useReducedMotion();
+  const pathMotion = (length, duration) =>
+    reduceMotion
+      ? {}
+      : {
+          initial: { strokeDasharray: length, strokeDashoffset: length },
+          animate: { strokeDashoffset: 0 },
+          transition: { duration, repeat: Infinity, ease: 'linear' },
+          style: { willChange: 'stroke-dashoffset' },
+        };
+
   return (
     <section
       id="hero-section"
@@ -45,10 +57,7 @@ export default function Hero() {
           strokeWidth="60"
           fill="transparent"
           strokeLinecap="round"
-          initial={{ strokeDasharray: "2000", strokeDashoffset: "2000" }}
-          animate={{ strokeDashoffset: 0 }}
-          transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-          style={{ willChange: "stroke-dashoffset" }}
+          {...pathMotion('2000', 15)}
           className="blur-[2px]"
         />
         <motion.path
@@ -57,10 +66,7 @@ export default function Hero() {
           strokeWidth="80"
           fill="transparent"
           strokeLinecap="round"
-          initial={{ strokeDasharray: "2500", strokeDashoffset: "2500" }}
-          animate={{ strokeDashoffset: 0 }}
-          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          style={{ willChange: "stroke-dashoffset" }}
+          {...pathMotion('2500', 20)}
           className="blur-[3px]"
         />
       </svg>

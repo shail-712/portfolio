@@ -13,6 +13,7 @@
 
 import { lazy } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { MotionConfig } from 'framer-motion';
 import { useTheme, useProjectModal } from './hooks';
 import Layout from './components/Layout';
 import ProjectModal from './components/ProjectModal';
@@ -55,6 +56,7 @@ export default function App() {
   const { isOpen, selectedProject, openModal, closeModal } = useProjectModal();
 
   return (
+    <MotionConfig reducedMotion="user">
     <BrowserRouter>
         <Routes>
           <Route path="/" element={<Layout theme={theme} toggleTheme={toggleTheme} />}>
@@ -70,5 +72,6 @@ export default function App() {
       {/* Global modal — outside Routes so it renders above everything */}
       <ProjectModal project={selectedProject} isOpen={isOpen} onClose={closeModal} />
     </BrowserRouter>
+    </MotionConfig>
   );
 }

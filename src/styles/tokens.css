@@ -143,3 +143,12 @@
   50% { box-shadow: 0 0 25px rgba(165,0,68,0.7), 0 0 45px rgba(0,77,152,0.5); }
   100% { box-shadow: 0 0 15px rgba(165,0,68,0.4), 0 0 30px rgba(0,77,152,0.3); }
 }
+
+/* Respect the OS "reduce motion" setting for the looping decorative animations */
+@media (prefers-reduced-motion: reduce) {
+  .tiki-taka-text,
+  .tiki-taka-path,
+  .animate-aura {
+    animation: none;
+  }
+}
